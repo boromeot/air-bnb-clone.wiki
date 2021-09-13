@@ -7,7 +7,7 @@
 * Signed in users should be able to view  **Spots**, **Reviews** and be able to create a **Booking**
 
 ## Spots
-* Button called 
+* 
 
 ## Booking 
 * 
